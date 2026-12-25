@@ -1,0 +1,6 @@
+{
+  "name": "Matson Safaris",
+  "description": "Premier travel and safari booking platform for stays, flights, safaris, and adventures",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
